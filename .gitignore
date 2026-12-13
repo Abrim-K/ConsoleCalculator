@@ -1,0 +1,12 @@
+build/
+debug/
+release/
+*.pro.user
+*.pro.user.*
+*.user
+*.o
+*.obj
+*.exe
+moc_*
+Makefile*
+.qmake.stash
